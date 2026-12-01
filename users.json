@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Sankar Mohanty",
+    "fatherName": "Kumuda Ranjan Mohanty",
+    "email": "26270024@outr.ac.in",
+    "roll": "MCA-26270024",
+    "gender": "Male",
+    "attendance": "92%",
+    "password": "outr123"
+  },
+  {
+    "name": "Rudradev Behera",
+    "fatherName": "Kartik Chandra Behera",
+    "email": "26270022@outr.ac.in",
+    "roll": "MCA-26270022",
+    "gender": "Male",
+    "attendance": "100%",
+    "password": "outr123"
+  },
+  {
+    "name": "Deepak Kumar Kar",
+    "fatherName": "Satyaban Kar",
+    "email": "26270009@outr.ac.in",
+    "roll": "MCA-26270009",
+    "gender": "Male",
+    "attendance": "98%",
+    "password": "outr123"
+  },
+  {
+    "name": "Shubhajit Das",
+    "fatherName": "Rabindra Kuymar Das",
+    "email": "26270030@outr.ac.in",
+    "roll": "MCA-26270030",
+    "gender": "Male",
+    "attendance": "93%",
+    "password": "outr123"
+  },
+  {
+    "name": "Himansu Swain ",
+    "fatherName": "Chaitanya Swain",
+    "email": "26270012@outr.ac.in",
+    "roll": "MCA-26270024",
+    "gender": "Male",
+    "attendance": "92%",
+    "password": "outr123"
+  },
+  {
+    "name": "Nibas Meher",
+    "fatherName": "Bighanaraj Meher",
+    "email": "26270015@outr.ac.in",
+    "roll": "MCA-26270015",
+    "gender": "Male",
+    "attendance": "92%",
+    "password": "outr123"
+  }
+]
